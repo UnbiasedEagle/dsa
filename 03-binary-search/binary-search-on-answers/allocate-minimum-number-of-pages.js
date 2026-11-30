@@ -33,63 +33,35 @@ TODO space:
 */
 
 function findPages(arr, k) {
-  // setup
-  // TODO: if there are fewer books than students, return -1
   if (arr.length < k) return -1;
 
-  // TODO: set `left` to the biggest single book
   let left = Math.max(...arr);
-
-  // TODO: set `right` to the sum of all pages
   let right = arr.reduce((sum, pages) => sum + pages, 0);
-  // TODO: create `answer` to remember the best limit that worked
   let answer = right;
 
-  // main loop
-  // TODO: while `left` is not past `right`, pick the middle page limit
   while (left <= right) {
     const mid = Math.floor((left + right) / 2);
 
-    // TODO: start with 1 student and 0 pages given to them
     let students = 1;
     let pages = 0;
 
-    // TODO: go through the books in order
     for (const book of arr) {
-      // TODO: if adding the book would pass the middle limit, move on to a new student and start their pages with this book
       if (pages + book > mid) {
         students++;
         pages = book;
       } else {
-        // TODO: otherwise add the book's pages to the current student
         pages += book;
       }
     }
 
-    // TODO: if the students needed are at most `k`, the middle limit works, so save it as `answer` and try a smaller limit
     if (students <= k) {
       answer = mid;
       right = mid - 1;
     } else {
-      // TODO: otherwise the middle limit is too small, so try a bigger one
       left = mid + 1;
     }
   }
 
-  // TODO: start with 1 student and 0 pages given to them
-
-  // TODO: go through the books in order
-
-  // TODO: if adding the book would pass the middle limit, move on to a new student and start their pages with this book
-
-  // TODO: otherwise add the book's pages to the current student
-
-  // TODO: if the students needed are at most `k`, the middle limit works, so save it as `answer` and try a smaller limit
-
-  // TODO: otherwise the middle limit is too small, so try a bigger one
-
-  // return
-  // TODO: return `answer`
   return answer;
 }
 
