@@ -33,27 +33,15 @@ TODO space:
 */
 
 function removeElement(nums, val) {
-  // setup
-  // TODO: create `k` as the next slot to write a kept number into, starting at 0
   let k = 0;
 
-  // main loop
-  // TODO: go through each number in `nums`
   for (const num of nums) {
-    // TODO: if the number is not equal to `val`, write it into slot `k`
     if (num !== val) {
       nums[k] = num;
-      // TODO: move `k` forward by one after writing
       k++;
     }
   }
 
-  // TODO: if the number is not equal to `val`, write it into slot `k`
-
-  // TODO: move `k` forward by one after writing
-
-  // return
-  // TODO: return `k`
   return k;
 }
 
