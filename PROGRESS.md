@@ -83,3 +83,14 @@
 - [ ] Search a 2D Matrix II
 - [ ] Kth Smallest Element in Sorted Matrix
 - [ ] Matrix Median
+
+## 04 Stack
+
+### Monotonic Stack
+- [ ] Next Greater Element I
+- [ ] Next Greater Element II
+- [ ] Daily Temperatures
+- [ ] Online Stock Span
+- [ ] Largest Rectangle in Histogram
+- [ ] Maximal Rectangle
+- [ ] Asteroid Collision
